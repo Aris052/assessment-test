@@ -1,0 +1,246 @@
+.completion-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.completion-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 60px 50px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  max-width: 520px;
+  width: 100%;
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.completion-icon {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  animation: bounceIn 0.6s ease-out;
+  animation-delay: 0.15s;
+  animation-fill-mode: both;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(-10deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1) rotate(-5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-10deg);
+  }
+}
+
+.envelope {
+  width: 80px;
+  height: 60px;
+  background: #d1fae5;
+  border: 3px solid #a7f3d0;
+  border-radius: 8px;
+  position: relative;
+  transform: rotate(-10deg);
+}
+
+.paper {
+  width: 60px;
+  height: 45px;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 4px;
+  position: absolute;
+  top: 5px;
+  left: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark {
+  font-size: 24px;
+  font-weight: bold;
+  color: #178215;
+}
+
+.completion-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 30px 0;
+  animation: fadeInUp 0.4s ease-out;
+  animation-delay: 0.3s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.completion-message {
+  margin-bottom: 40px;
+  animation: fadeInUp 0.4s ease-out;
+  animation-delay: 0.4s;
+  animation-fill-mode: both;
+}
+
+.completion-message p {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0 0 5px 0;
+  line-height: 1.4;
+}
+
+.homepage-button {
+  background: #ffffff;
+  color: #374151;
+  border: 2px solid #178215;
+  border-radius: 14px;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto;
+  box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+  animation: slideInUp 0.4s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: both;
+}
+
+.homepage-button:hover {
+  background: #178215;
+  color: #ffffff;
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+}
+
+.arrow {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .completion-screen {
+    padding: 30px 15px;
+  }
+  
+  .completion-card {
+    padding: 40px 30px;
+    max-width: 100%;
+  }
+  
+  .completion-title {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+  }
+  
+  .completion-message {
+    margin-bottom: 35px;
+  }
+  
+  .completion-message p {
+    font-size: 1.1rem;
+  }
+  
+  .envelope {
+    width: 70px;
+    height: 52px;
+  }
+  
+  .paper {
+    width: 52px;
+    height: 38px;
+    top: 4px;
+    left: 7px;
+  }
+  
+  .checkmark {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .completion-screen {
+    padding: 25px 10px;
+  }
+  
+  .completion-card {
+    padding: 35px 25px;
+  }
+  
+  .completion-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  
+  .completion-message {
+    margin-bottom: 30px;
+  }
+  
+  .completion-message p {
+    font-size: 1rem;
+  }
+  
+  .homepage-button {
+    padding: 14px 24px;
+    font-size: 1rem;
+  }
+  
+  .envelope {
+    width: 60px;
+    height: 45px;
+  }
+  
+  .paper {
+    width: 45px;
+    height: 32px;
+    top: 3px;
+    left: 6px;
+  }
+  
+  .checkmark {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,259 @@
+.intro-screen {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.intro-container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.intro-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.intro-title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 auto 32px auto;
+  line-height: 1.1;
+  max-width: 1400px;
+  width: 100%;
+  display: block;
+  text-align: center;
+}
+
+.intro-description {
+  font-size: 1.3rem;
+  color: #374151;
+  margin: 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.intro-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+.content-boxes {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  max-width: 1450px;
+  position: relative;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  margin: 0 auto;
+}
+
+.content-boxes::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 600px;
+  height: 400px;
+  background: linear-gradient(135deg, #EAF3E0 0px, #EAF3E0 80px, #FFFCDD 200px, #FFFFFF 280px, #FFFFFF 600px);
+  border-radius: 24px 24px 24px 24px;
+  z-index: 0;
+}
+
+.content-boxes::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 600px;
+  height: 400px;
+  background: linear-gradient(315deg, #F9FAE8 0px, #F6FCF2 100px, #D8E6D5 180px, #FFFFFF 350px, #FFFFFF 600px);
+  filter: blur(10px);
+  border-radius: 24px 24px 24px 24px;
+  z-index: 0;
+}
+
+.content-box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 32px;
+  flex: 1;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  position: relative;
+  z-index: 1;
+}
+
+
+.column-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.column-subtitle {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0 0 20px 0;
+  line-height: 1.5;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 30px 0 0 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1;
+}
+
+
+
+.feature-icon {
+  color: #178215;
+  font-size: 4.2rem;
+  margin-right: 2px;
+  margin-top: -32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  line-height: 1;
+}
+
+.cta-button {
+  background: #178215;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 16px 32px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+  background: #0E520D;
+  transform: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .intro-screen {
+    padding: 20px 15px;
+  }
+  
+  .intro-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .intro-description {
+    font-size: 1.1rem;
+    max-width: 600px;
+  }
+  
+  .content-boxes {
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    max-width: 100%;
+  }
+  
+  .content-boxes::before {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+  }
+  
+  .content-boxes::after {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    filter: blur(8px);
+  }
+  
+  .content-box {
+    padding: 25px;
+  }
+  
+  .column-title {
+    font-size: 1.8rem;
+  }
+  
+  .feature-icon {
+    font-size: 3rem;
+    margin-top: -25px;
+  }
+  
+  .intro-header {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-screen {
+    padding: 15px 10px;
+  }
+  
+  .intro-title {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+  
+  .intro-description {
+    font-size: 1rem;
+  }
+  
+  .content-boxes {
+    padding: 20px;
+  }
+  
+  .content-box {
+    padding: 20px;
+  }
+  
+  .column-title {
+    font-size: 1.5rem;
+  }
+  
+  .feature-item {
+    font-size: 0.9rem;
+  }
+  
+  .feature-icon {
+    font-size: 2.5rem;
+    margin-top: -20px;
+  }
+  
+  .cta-button {
+    padding: 14px 28px;
+    font-size: 1rem;
+  }
+}
